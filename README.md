@@ -27,8 +27,8 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,pytorch,fastapi,nodejs,express,react,nextjs" />
-  <img src="https://skillicons.dev/icons?i=postgres,redis,supabase,docker,solidity,git,linux" />
+  <img src="https://skillicons.dev/icons?i=python,ts,java,cpp,bash,solidity,pytorch,fastapi,nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,postgres,redis,supabase,docker,aws,githubactions,git,linux" />
 </p>
 
 <hr>
